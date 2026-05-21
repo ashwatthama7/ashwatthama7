@@ -7,7 +7,7 @@ Fresh graduate from Nepal focused on **Machine Learning, AI, and Data Science** 
 What I'm Working With
 
 **ML / AI**
-`Python` `TensorFlow` `scikit-learn` `HuggingFace` `ChromaDB` `Groq`
+`Python` `TensorFlow` `scikit-learn` `HuggingFace` `ChromaDB` `Groq` `PyTorch`
 
 **Data & Processing**
 `Pandas` `NumPy` `OpenCV` `Matplotlib`
